@@ -1,4 +1,3 @@
-import axios from 'axios';
 import { fetchGoogleSheetsData } from 'google-sheets-mapper'
 
 //google spreadsheet api methods
@@ -10,7 +9,7 @@ export const getSheet = async ( sheetName ) => {
          sheetsOptions: [{ id: sheetName }],
       });
    } catch (error) {
-      console.erorr(error);
+      console.error(error);
       throw error;
    }
 }
@@ -28,7 +27,6 @@ export const getLinks = async ( linkNames ) => {
 
       linkNames.forEach(name => {
          links[name] = tempData[name];
-         console.log(name);
       });
 
       return links;

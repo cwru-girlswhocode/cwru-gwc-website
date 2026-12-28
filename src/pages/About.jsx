@@ -224,7 +224,7 @@ export default function About() {
                <div>
                   <iframe width="100%" height="350vh" src="https://www.youtube.com/embed/jFms7zHxDlM" title="Cracking the Gender Code" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
                   <Typography variant='body2' sx={{fontStyle: 'italic', fontSize: '18px', pt: '5px'}}>
-                     Source: "Cracking the Gender Code", Girls Who Code (2016)
+                     Source: &ldquo;Cracking the Gender Code&rdquo;, Girls Who Code (2016)
                   </Typography>
                </div>
             </Stack>
