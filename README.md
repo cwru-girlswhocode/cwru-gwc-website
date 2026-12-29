@@ -2,15 +2,14 @@
 
 Live at **[www.cwrugirlswhocode.com](https://www.cwrugirlswhocode.com)**
 
-A static React site. There is no backend. Content lives in a Google Sheet, so most
-updates need no code change and no deploy.
+This is a static React website without a backend. Database is based in Google Drive, so most updates need no code change and no deploy. Upside is the simple upkeep and maintenance!
 
 ---
 
-## Updating the site without touching code
+## Updating the site
 
-Most of what changes semester to semester lives in the content spreadsheet. Edit the
-sheet, and the site picks it up on the next page load — no deploy, no pull request.
+Most of what changes semester to semester lives in the content spreadsheet and Google Drive. Edit the
+sheet, and the site picks it up on the next page load: no deploys or pull requests.
 
 | What you want to change | Where |
 |---|---|
@@ -107,8 +106,7 @@ Browser: index.html -> main.jsx (HashRouter) -> App.jsx (theme) <--+
 | `/contact` | `src/pages/Contact.jsx` | `Links`, EmailJS |
 | `/contact/faqs` | `src/pages/FAQ.jsx` | `Parent Questions`, `Student Questions` |
 
-Routing uses `HashRouter`, which is why URLs look like `/#/about` — GitHub Pages can't
-rewrite paths for client-side routes.
+Routing uses `HashRouter`.
 
 `src/api.jsx` has the two functions that talk to Sheets: `getSheet(name)` fetches one
 tab, `getLinks(names)` pulls named columns from the first row of `Links`.
