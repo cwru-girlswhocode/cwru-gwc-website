@@ -62,23 +62,6 @@ GitHub Pages. There is nothing to run by hand.
 
 ---
 
-## Spreadsheet contract
-
-The code reads the spreadsheet by exact names. These are the things that will silently
-break the site if changed:
-
-- **Tab names** must stay exactly: `Semester Info`, `Links`, `Facilitator Pics`,
-  `Parent Questions`, `Student Questions`.
-- **Column headers** are read by name. Renaming a column breaks whatever reads it.
-- **Row order matters in `Semester Info`.** The code currently assumes Python is the
-  first row and Arduino the second. Reordering them swaps the two courses on the site.
-- The `Links` tab is read from its **first data row only**.
-
-If the site goes blank or a section is empty, a renamed tab or column is the first thing
-to check.
-
----
-
 ## Architecture
 
 ```
